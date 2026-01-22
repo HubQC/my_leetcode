@@ -16,6 +16,7 @@
 7. [BFS (Breadth-First Search)](#7-bfs-breadth-first-search)
 8. [DFS (Depth-First Search)](#8-dfs-depth-first-search)
 9. [Prefix Sum](#9-prefix-sum)
+10. [Common Models & Utilities](#10-common-models--utilities)
 
 ---
 
@@ -161,7 +162,7 @@ The project is organized by algorithm categories. Each category has its own dire
 - [ ] [752. Open the Lock](src/main/java/com/leetcode/category/bfs/OpentheLock.java) ([link](https://leetcode.com/problems/open-the-lock/)) (🟡 Medium)
 - [ ] [815. Bus Routes](src/main/java/com/leetcode/category/bfs/BusRoutes.java) ([link](https://leetcode.com/problems/bus-routes/)) (🔴 Hard)
 - [ ] [1091. Shortest Path in Binary Matrix](src/main/java/com/leetcode/category/bfs/ShortestPathinBinaryMatrix.java) ([link](https://leetcode.com/problems/shortest-path-in-binary-matrix/)) (🟡 Medium)
-- [ ] [542. 01 Matrix](src/main/java/com/leetcode/category/bfs/Matrix.java) ([link](https://leetcode.com/problems/01-matrix/)) (🟡 Medium)
+- [ ] [542. 01 Matrix](src/main/java/com/leetcode/category/bfs/ZeroOneMatrix.java) ([link](https://leetcode.com/problems/01-matrix/)) (🟡 Medium)
 - [ ] [1293. Shortest Path in a Grid with Obstacles](src/main/java/com/leetcode/category/bfs/ShortestPathinaGridwithObstacles.java) ([link](https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination/)) (🔴 Hard)
 - [ ] [417. Pacific Atlantic Water Flow](src/main/java/com/leetcode/category/bfs/PacificAtlanticWaterFlow.java) ([link](https://leetcode.com/problems/pacific-atlantic-water-flow/)) (🟡 Medium)
 
@@ -176,67 +177,68 @@ The project is organized by algorithm categories. Each category has its own dire
 *Core Skills: Recursion, Backtracking, Divide & Conquer*
 
 ### Tree DFS
-- [ ] [543. Diameter of Binary Tree](src/main/java/com/leetcode/category/dfs/DiameterofBinaryTree.java) ([link](https://leetcode.com/problems/diameter-of-binary-tree/)) (🟢 Easy)
-- [ ] [124. Binary Tree Maximum Path Sum](src/main/java/com/leetcode/category/dfs/BinaryTreeMaximumPathSum.java) ([link](https://leetcode.com/problems/binary-tree-maximum-path-sum/)) (🔴 Hard)
-- [ ] [226. Invert Binary Tree](src/main/java/com/leetcode/category/dfs/InvertBinaryTree.java) ([link](https://leetcode.com/problems/invert-binary-tree/)) (🟢 Easy)
-- [ ] [101. Symmetric Tree](src/main/java/com/leetcode/category/dfs/SymmetricTree.java) ([link](https://leetcode.com/problems/symmetric-tree/)) (🟢 Easy)
-- [ ] [951. Flip Equivalent Binary Trees](src/main/java/com/leetcode/category/dfs/FlipEquivalentBinaryTrees.java) ([link](https://leetcode.com/problems/flip-equivalent-binary-trees/)) (🟡 Medium)
-- [ ] [236. Lowest Common Ancestor of a Binary Tree](src/main/java/com/leetcode/category/dfs/LowestCommonAncestorofaBinaryTree.java) ([link](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/)) (🟡 Medium)
-- [ ] [105. Construct BT from Preorder and Inorder](src/main/java/com/leetcode/category/dfs/ConstructBTfromPreorderandInorder.java) ([link](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)) (🟡 Medium)
-- [ ] [104. Maximum Depth of Binary Tree](src/main/java/com/leetcode/category/dfs/MaximumDepthofBinaryTree.java) ([link](https://leetcode.com/problems/maximum-depth-of-binary-tree/)) (🟢 Easy)
-- [ ] [987. Vertical Order Traversal of a Binary Tree](src/main/java/com/leetcode/category/dfs/VerticalOrderTraversalofaBinaryTree.java) ([link](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/)) (🔴 Hard)
-- [ ] [1485. Clone Binary Tree With Random Pointer](src/main/java/com/leetcode/category/dfs/CloneBinaryTreeWithRandomPointer.java) ([link](https://leetcode.com/problems/clone-binary-tree-with-random-pointer/)) (🟡 Medium)
-- [ ] [572. Subtree of Another Tree](src/main/java/com/leetcode/category/dfs/SubtreeofAnotherTree.java) ([link](https://leetcode.com/problems/subtree-of-another-tree/)) (🟢 Easy)
-- [ ] [863. All Nodes Distance K in Binary Tree](src/main/java/com/leetcode/category/dfs/AllNodesDistanceKinBinaryTree.java) ([link](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/)) (🟡 Medium)
-- [ ] [1110. Delete Nodes And Return Forest](src/main/java/com/leetcode/category/dfs/DeleteNodesAndReturnForest.java) ([link](https://leetcode.com/problems/delete-nodes-and-return-forest/)) (🟡 Medium)
+- [ ] [543. Diameter of Binary Tree](src/main/java/com/leetcode/category/dfs/tree/DiameterofBinaryTree.java) ([link](https://leetcode.com/problems/diameter-of-binary-tree/)) (🟢 Easy)
+- [ ] [124. Binary Tree Maximum Path Sum](src/main/java/com/leetcode/category/dfs/tree/BinaryTreeMaximumPathSum.java) ([link](https://leetcode.com/problems/binary-tree-maximum-path-sum/)) (🔴 Hard)
+- [ ] [226. Invert Binary Tree](src/main/java/com/leetcode/category/dfs/tree/InvertBinaryTree.java) ([link](https://leetcode.com/problems/invert-binary-tree/)) (🟢 Easy)
+- [ ] [101. Symmetric Tree](src/main/java/com/leetcode/category/dfs/tree/SymmetricTree.java) ([link](https://leetcode.com/problems/symmetric-tree/)) (🟢 Easy)
+- [ ] [951. Flip Equivalent Binary Trees](src/main/java/com/leetcode/category/dfs/tree/FlipEquivalentBinaryTrees.java) ([link](https://leetcode.com/problems/flip-equivalent-binary-trees/)) (🟡 Medium)
+- [ ] [236. Lowest Common Ancestor of a Binary Tree](src/main/java/com/leetcode/category/dfs/tree/LowestCommonAncestorofaBinaryTree.java) ([link](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/)) (🟡 Medium)
+- [ ] [105. Construct BT from Preorder and Inorder](src/main/java/com/leetcode/category/dfs/tree/ConstructBTfromPreorderandInorder.java) ([link](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)) (🟡 Medium)
+- [ ] [104. Maximum Depth of Binary Tree](src/main/java/com/leetcode/category/dfs/tree/MaximumDepthofBinaryTree.java) ([link](https://leetcode.com/problems/maximum-depth-of-binary-tree/)) (🟢 Easy)
+- [ ] [987. Vertical Order Traversal of a Binary Tree](src/main/java/com/leetcode/category/dfs/tree/VerticalOrderTraversalofaBinaryTree.java) ([link](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/)) (🔴 Hard)
+- [ ] [1485. Clone Binary Tree With Random Pointer](src/main/java/com/leetcode/category/dfs/tree/CloneBinaryTreeWithRandomPointer.java) ([link](https://leetcode.com/problems/clone-binary-tree-with-random-pointer/)) (🟡 Medium)
+- [ ] [572. Subtree of Another Tree](src/main/java/com/leetcode/category/dfs/tree/SubtreeofAnotherTree.java) ([link](https://leetcode.com/problems/subtree-of-another-tree/)) (🟢 Easy)
+- [ ] [863. All Nodes Distance K in Binary Tree](src/main/java/com/leetcode/category/dfs/tree/AllNodesDistanceKinBinaryTree.java) ([link](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/)) (🟡 Medium)
+- [ ] [1110. Delete Nodes And Return Forest](src/main/java/com/leetcode/category/dfs/tree/DeleteNodesAndReturnForest.java) ([link](https://leetcode.com/problems/delete-nodes-and-return-forest/)) (🟡 Medium)
+- [ ] [230. Kth Smallest Element in a BST](src/main/java/com/leetcode/category/dfs/tree/KthSmallestElementinaBST.java) ([link](https://leetcode.com/problems/kth-smallest-element-in-a-bst/)) (🟡 Medium)
+- [ ] [98. Validate Binary Search Tree](src/main/java/com/leetcode/category/dfs/tree/ValidateBinarySearchTree.java) ([link](https://leetcode.com/problems/validate-binary-search-tree/)) (🟡 Medium)
+- [ ] [270. Closest Binary Search Tree Value](src/main/java/com/leetcode/category/dfs/tree/ClosestBinarySearchTreeValue.java) ([link](https://leetcode.com/problems/closest-binary-search-tree-value/)) (🟢 Easy)
+- [ ] [235. Lowest Common Ancestor of a BST](src/main/java/com/leetcode/category/dfs/tree/LowestCommonAncestorofaBST.java) ([link](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/)) (🟢 Easy)
+- [ ] [669. Trim a Binary Search Tree](src/main/java/com/leetcode/category/dfs/tree/TrimaBinarySearchTree.java) ([link](https://leetcode.com/problems/trim-a-binary-search-tree/)) (🟡 Medium)
+- [ ] [700. Search in a Binary Search Tree](src/main/java/com/leetcode/category/dfs/tree/SearchinaBinarySearchTree.java) ([link](https://leetcode.com/problems/search-in-a-binary-search-tree/)) (🟢 Easy)
+- [ ] [108. Convert Sorted Array to BST](src/main/java/com/leetcode/category/dfs/tree/ConvertSortedArraytoBST.java) ([link](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/)) (🟢 Easy)
+- [ ] [333. Largest BST Subtree](src/main/java/com/leetcode/category/dfs/tree/LargestBSTSubtree.java) ([link](https://leetcode.com/problems/largest-bst-subtree/)) (🟡 Medium)
+- [ ] [285. Inorder Successor in BST](src/main/java/com/leetcode/category/dfs/tree/InorderSuccessorinBST.java) ([link](https://leetcode.com/problems/inorder-successor-in-bst/)) (🟡 Medium)
 
-### BST (Binary Search Tree)
-- [ ] [230. Kth Smallest Element in a BST](src/main/java/com/leetcode/category/dfs/KthSmallestElementinaBST.java) ([link](https://leetcode.com/problems/kth-smallest-element-in-a-bst/)) (🟡 Medium)
-- [ ] [98. Validate Binary Search Tree](src/main/java/com/leetcode/category/dfs/ValidateBinarySearchTree.java) ([link](https://leetcode.com/problems/validate-binary-search-tree/)) (🟡 Medium)
-- [ ] [270. Closest Binary Search Tree Value](src/main/java/com/leetcode/category/dfs/ClosestBinarySearchTreeValue.java) ([link](https://leetcode.com/problems/closest-binary-search-tree-value/)) (🟢 Easy)
-- [ ] [235. Lowest Common Ancestor of a BST](src/main/java/com/leetcode/category/dfs/LowestCommonAncestorofaBST.java) ([link](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/)) (🟢 Easy)
-- [ ] [669. Trim a Binary Search Tree](src/main/java/com/leetcode/category/dfs/TrimaBinarySearchTree.java) ([link](https://leetcode.com/problems/trim-a-binary-search-tree/)) (🟡 Medium)
-- [ ] [700. Search in a Binary Search Tree](src/main/java/com/leetcode/category/dfs/SearchinaBinarySearchTree.java) ([link](https://leetcode.com/problems/search-in-a-binary-search-tree/)) (🟢 Easy)
-- [ ] [108. Convert Sorted Array to BST](src/main/java/com/leetcode/category/dfs/ConvertSortedArraytoBST.java) ([link](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/)) (🟢 Easy)
-- [ ] [333. Largest BST Subtree](src/main/java/com/leetcode/category/dfs/LargestBSTSubtree.java) ([link](https://leetcode.com/problems/largest-bst-subtree/)) (🟡 Medium)
-- [ ] [285. Inorder Successor in BST](src/main/java/com/leetcode/category/dfs/InorderSuccessorinBST.java) ([link](https://leetcode.com/problems/inorder-successor-in-bst/)) (🟡 Medium)
+### Backtracking
+- [ ] [51. N-Queens](src/main/java/com/leetcode/category/dfs/backtracking/NQueens.java) ([link](https://leetcode.com/problems/n-queens/)) (🔴 Hard)
+- [ ] [291. Word Pattern II](src/main/java/com/leetcode/category/dfs/backtracking/WordPatternII.java) ([link](https://leetcode.com/problems/word-pattern-ii/)) (🟡 Medium)
+- [ ] [126. Word Ladder II](src/main/java/com/leetcode/category/dfs/backtracking/WordLadderII.java) ([link](https://leetcode.com/problems/word-ladder-ii/)) (🔴 Hard)
+- [ ] [93. Restore IP Addresses](src/main/java/com/leetcode/category/dfs/backtracking/RestoreIPAddresses.java) ([link](https://leetcode.com/problems/restore-ip-addresses/)) (🟡 Medium)
+- [ ] [22. Generate Parentheses](src/main/java/com/leetcode/category/dfs/backtracking/GenerateParentheses.java) ([link](https://leetcode.com/problems/generate-parentheses/)) (🟡 Medium)
+- [ ] [301. Remove Invalid Parentheses](src/main/java/com/leetcode/category/dfs/backtracking/RemoveInvalidParentheses.java) ([link](https://leetcode.com/problems/remove-invalid-parentheses/)) (🔴 Hard)
+- [ ] [37. Sudoku Solver](src/main/java/com/leetcode/category/dfs/backtracking/SudokuSolver.java) ([link](https://leetcode.com/problems/sudoku-solver/)) (🔴 Hard)
+- [ ] [212. Word Search II](src/main/java/com/leetcode/category/dfs/backtracking/WordSearchII.java) ([link](https://leetcode.com/problems/word-search-ii/)) (🔴 Hard)
+- [ ] [1087. Brace Expansion](src/main/java/com/leetcode/category/dfs/backtracking/BraceExpansion.java) ([link](https://leetcode.com/problems/brace-expansion/)) (🟡 Medium)
+- [ ] [131. Palindrome Partitioning](src/main/java/com/leetcode/category/dfs/backtracking/PalindromePartitioning.java) ([link](https://leetcode.com/problems/palindrome-partitioning/)) (🟡 Medium)
+- [ ] [17. Letter Combinations of a Phone Number](src/main/java/com/leetcode/category/dfs/backtracking/LetterCombinationsofaPhoneNumber.java) ([link](https://leetcode.com/problems/letter-combinations-of-a-phone-number/)) (🟡 Medium)
+- [ ] [39. Combination Sum](src/main/java/com/leetcode/category/dfs/backtracking/CombinationSum.java) ([link](https://leetcode.com/problems/combination-sum/)) (🟡 Medium)
+- [ ] [78. Subsets](src/main/java/com/leetcode/category/dfs/backtracking/Subsets.java) ([link](https://leetcode.com/problems/subsets/)) (🟡 Medium)
+- [ ] [46. Permutations](src/main/java/com/leetcode/category/dfs/backtracking/Permutations.java) ([link](https://leetcode.com/problems/permutations/)) (🟡 Medium)
+- [ ] [77. Combinations](src/main/java/com/leetcode/category/dfs/backtracking/Combinations.java) ([link](https://leetcode.com/problems/combinations/)) (🟡 Medium)
+- [ ] [698. Partition to K Equal Sum Subsets](src/main/java/com/leetcode/category/dfs/backtracking/PartitiontoKEqualSumSubsets.java) ([link](https://leetcode.com/problems/partition-to-k-equal-sum-subsets/)) (🟡 Medium)
+- [ ] [526. Beautiful Arrangement](src/main/java/com/leetcode/category/dfs/backtracking/BeautifulArrangement.java) ([link](https://leetcode.com/problems/beautiful-arrangement/)) (🟡 Medium)
 
-### Backtracking / Graph DFS
-- [ ] [394. Decode String](src/main/java/com/leetcode/category/dfs/DecodeString.java) ([link](https://leetcode.com/problems/decode-string/)) (🟡 Medium)
-- [ ] [51. N-Queens](src/main/java/com/leetcode/category/dfs/NQueens.java) ([link](https://leetcode.com/problems/n-queens/)) (🔴 Hard)
-- [ ] [291. Word Pattern II](src/main/java/com/leetcode/category/dfs/WordPatternII.java) ([link](https://leetcode.com/problems/word-pattern-ii/)) (🟡 Medium)
-- [ ] [126. Word Ladder II](src/main/java/com/leetcode/category/dfs/WordLadderII.java) ([link](https://leetcode.com/problems/word-ladder-ii/)) (🔴 Hard)
-- [ ] [93. Restore IP Addresses](src/main/java/com/leetcode/category/dfs/RestoreIPAddresses.java) ([link](https://leetcode.com/problems/restore-ip-addresses/)) (🟡 Medium)
-- [ ] [22. Generate Parentheses](src/main/java/com/leetcode/category/dfs/GenerateParentheses.java) ([link](https://leetcode.com/problems/generate-parentheses/)) (🟡 Medium)
-- [ ] [856. Score of Parentheses](src/main/java/com/leetcode/category/dfs/ScoreofParentheses.java) ([link](https://leetcode.com/problems/score-of-parentheses/)) (🟡 Medium)
-- [ ] [301. Remove Invalid Parentheses](src/main/java/com/leetcode/category/dfs/RemoveInvalidParentheses.java) ([link](https://leetcode.com/problems/remove-invalid-parentheses/)) (🔴 Hard)
-- [ ] [37. Sudoku Solver](src/main/java/com/leetcode/category/dfs/SudokuSolver.java) ([link](https://leetcode.com/problems/sudoku-solver/)) (🔴 Hard)
-- [ ] [212. Word Search II](src/main/java/com/leetcode/category/dfs/WordSearchII.java) ([link](https://leetcode.com/problems/word-search-ii/)) (🔴 Hard)
-- [ ] [1087. Brace Expansion](src/main/java/com/leetcode/category/dfs/BraceExpansion.java) ([link](https://leetcode.com/problems/brace-expansion/)) (🟡 Medium)
-- [ ] [399. Evaluate Division](src/main/java/com/leetcode/category/dfs/EvaluateDivision.java) ([link](https://leetcode.com/problems/evaluate-division/)) (🟡 Medium)
-- [ ] [1274. Number of Ships in a Rectangle](src/main/java/com/leetcode/category/dfs/NumberofShipsinaRectangle.java) ([link](https://leetcode.com/problems/number-of-ships-in-a-rectangle/)) (🔴 Hard)
-- [ ] [1376. Time Needed to Inform All Employees](src/main/java/com/leetcode/category/dfs/TimeNeededtoInformAllEmployees.java) ([link](https://leetcode.com/problems/time-needed-to-inform-all-employees/)) (🟡 Medium)
-- [ ] [694. Number of Distinct Islands](src/main/java/com/leetcode/category/dfs/NumberofDistinctIslands.java) ([link](https://leetcode.com/problems/number-of-distinct-islands/)) (🟡 Medium)
-- [ ] [131. Palindrome Partitioning](src/main/java/com/leetcode/category/dfs/PalindromePartitioning.java) ([link](https://leetcode.com/problems/palindrome-partitioning/)) (🟡 Medium)
-- [ ] [17. Letter Combinations of a Phone Number](src/main/java/com/leetcode/category/dfs/LetterCombinationsofaPhoneNumber.java) ([link](https://leetcode.com/problems/letter-combinations-of-a-phone-number/)) (🟡 Medium)
-- [ ] [39. Combination Sum](src/main/java/com/leetcode/category/dfs/CombinationSum.java) ([link](https://leetcode.com/problems/combination-sum/)) (🟡 Medium)
-- [ ] [78. Subsets](src/main/java/com/leetcode/category/dfs/Subsets.java) ([link](https://leetcode.com/problems/subsets/)) (🟡 Medium)
-- [ ] [46. Permutations](src/main/java/com/leetcode/category/dfs/Permutations.java) ([link](https://leetcode.com/problems/permutations/)) (🟡 Medium)
-- [ ] [77. Combinations](src/main/java/com/leetcode/category/dfs/Combinations.java) ([link](https://leetcode.com/problems/combinations/)) (🟡 Medium)
-- [ ] [698. Partition to K Equal Sum Subsets](src/main/java/com/leetcode/category/dfs/PartitiontoKEqualSumSubsets.java) ([link](https://leetcode.com/problems/partition-to-k-equal-sum-subsets/)) (🟡 Medium)
-- [ ] [526. Beautiful Arrangement](src/main/java/com/leetcode/category/dfs/BeautifulArrangement.java) ([link](https://leetcode.com/problems/beautiful-arrangement/)) (🟡 Medium)
+### Graph DFS
+- [ ] [399. Evaluate Division](src/main/java/com/leetcode/category/dfs/graph/EvaluateDivision.java) ([link](https://leetcode.com/problems/evaluate-division/)) (🟡 Medium)
+- [ ] [1274. Number of Ships in a Rectangle](src/main/java/com/leetcode/category/dfs/graph/NumberofShipsinaRectangle.java) ([link](https://leetcode.com/problems/number-of-ships-in-a-rectangle/)) (🔴 Hard)
+- [ ] [1376. Time Needed to Inform All Employees](src/main/java/com/leetcode/category/dfs/graph/TimeNeededtoInformAllEmployees.java) ([link](https://leetcode.com/problems/time-needed-to-inform-all-employees/)) (🟡 Medium)
+- [ ] [694. Number of Distinct Islands](src/main/java/com/leetcode/category/dfs/graph/NumberofDistinctIslands.java) ([link](https://leetcode.com/problems/number-of-distinct-islands/)) (🟡 Medium)
 
-### Memoization
-- [ ] [139. Word Break II](src/main/java/com/leetcode/category/dfs/WordBreakII.java) ([link](https://leetcode.com/problems/word-break-ii/)) (🔴 Hard)
-- [ ] [72. Edit Distance](src/main/java/com/leetcode/category/dfs/EditDistance.java) ([link](https://leetcode.com/problems/edit-distance/)) (🔴 Hard)
-- [ ] [377. Combination Sum IV](src/main/java/com/leetcode/category/dfs/CombinationSumIV.java) ([link](https://leetcode.com/problems/combination-sum-iv/)) (🟡 Medium)
-- [ ] [1235. Maximum Profit in Job Scheduling](src/main/java/com/leetcode/category/dfs/MaximumProfitinJobScheduling.java) ([link](https://leetcode.com/problems/maximum-profit-in-job-scheduling/)) (🔴 Hard)
-- [ ] [1335. Minimum Difficulty of a Job Schedule](src/main/java/com/leetcode/category/dfs/MinimumDifficultyofaJobSchedule.java) ([link](https://leetcode.com/problems/minimum-difficulty-of-a-job-schedule/)) (🔴 Hard)
-- [ ] [1216. Valid Palindrome III](src/main/java/com/leetcode/category/dfs/ValidPalindromeIII.java) ([link](https://leetcode.com/problems/valid-palindrome-iii/)) (🔴 Hard)
-- [ ] [97. Interleaving String](src/main/java/com/leetcode/category/dfs/InterleavingString.java) ([link](https://leetcode.com/problems/interleaving-string/)) (🟡 Medium)
-- [ ] [472. Concatenated Words](src/main/java/com/leetcode/category/dfs/ConcatenatedWords.java) ([link](https://leetcode.com/problems/concatenated-words/)) (🔴 Hard)
-- [ ] [403. Frog Jump](src/main/java/com/leetcode/category/dfs/FrogJump.java) ([link](https://leetcode.com/problems/frog-jump/)) (🔴 Hard)
-- [ ] [329. Longest Increasing Path in a Matrix](src/main/java/com/leetcode/category/dfs/LongestIncreasingPathinaMatrix.java) ([link](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/)) (🔴 Hard)
+### Recursion / Memoization
+- [ ] [394. Decode String](src/main/java/com/leetcode/category/dfs/recursion/DecodeString.java) ([link](https://leetcode.com/problems/decode-string/)) (🟡 Medium)
+- [ ] [856. Score of Parentheses](src/main/java/com/leetcode/category/dfs/recursion/ScoreofParentheses.java) ([link](https://leetcode.com/problems/score-of-parentheses/)) (🟡 Medium)
+- [ ] [139. Word Break II](src/main/java/com/leetcode/category/dfs/recursion/WordBreakII.java) ([link](https://leetcode.com/problems/word-break-ii/)) (🔴 Hard)
+- [ ] [72. Edit Distance](src/main/java/com/leetcode/category/dfs/recursion/EditDistance.java) ([link](https://leetcode.com/problems/edit-distance/)) (🔴 Hard)
+- [ ] [377. Combination Sum IV](src/main/java/com/leetcode/category/dfs/recursion/CombinationSumIV.java) ([link](https://leetcode.com/problems/combination-sum-iv/)) (🟡 Medium)
+- [ ] [1235. Maximum Profit in Job Scheduling](src/main/java/com/leetcode/category/dfs/recursion/MaximumProfitinJobScheduling.java) ([link](https://leetcode.com/problems/maximum-profit-in-job-scheduling/)) (🔴 Hard)
+- [ ] [1335. Minimum Difficulty of a Job Schedule](src/main/java/com/leetcode/category/dfs/recursion/MinimumDifficultyofaJobSchedule.java) ([link](https://leetcode.com/problems/minimum-difficulty-of-a-job-schedule/)) (🔴 Hard)
+- [ ] [1216. Valid Palindrome III](src/main/java/com/leetcode/category/dfs/recursion/ValidPalindromeIII.java) ([link](https://leetcode.com/problems/valid-palindrome-iii/)) (🔴 Hard)
+- [ ] [97. Interleaving String](src/main/java/com/leetcode/category/dfs/recursion/InterleavingString.java) ([link](https://leetcode.com/problems/interleaving-string/)) (🟡 Medium)
+- [ ] [472. Concatenated Words](src/main/java/com/leetcode/category/dfs/recursion/ConcatenatedWords.java) ([link](https://leetcode.com/problems/concatenated-words/)) (🔴 Hard)
+- [ ] [403. Frog Jump](src/main/java/com/leetcode/category/dfs/recursion/FrogJump.java) ([link](https://leetcode.com/problems/frog-jump/)) (🔴 Hard)
+- [ ] [329. Longest Increasing Path in a Matrix](src/main/java/com/leetcode/category/dfs/recursion/LongestIncreasingPathinaMatrix.java) ([link](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/)) (🔴 Hard)
+
 
 ## 9. Prefix Sum
 *Core Skills: Range Sum, Subarray Sum*
@@ -246,6 +248,24 @@ The project is organized by algorithm categories. Each category has its own dire
 - [ ] [1031. Maximum Sum of Two Non-Overlapping Subarrays](src/main/java/com/leetcode/category/prefixsum/MaximumSumofTwoNonOverlappingSubarrays.java) ([link](https://leetcode.com/problems/maximum-sum-of-two-non-overlapping-subarrays/)) (🟡 Medium)
 - [ ] [523. Continuous Subarray Sum](src/main/java/com/leetcode/category/prefixsum/ContinuousSubarraySum.java) ([link](https://leetcode.com/problems/continuous-subarray-sum/)) (🟡 Medium)
 - [ ] [304. Range Sum Query 2D - Immutable](src/main/java/com/leetcode/category/prefixsum/RangeSumQuery2DImmutable.java) ([link](https://leetcode.com/problems/range-sum-query-2d-immutable/)) (🟡 Medium)
+
+## ⚙️ Gradle Instructions
+
+This project uses Gradle for building and testing. The Gradle Wrapper is included, so you don't need to install Gradle manually.
+
+- **Build the project:**
+  ```bash
+  ./gradlew build
+  ```
+- **Run all tests:**
+  ```bash
+  ./gradlew test
+  ```
+- **Run a specific problem (e.g., TwoSum):**
+  Edit the `mainClass` in `build.gradle` to point to the desired solution, e.g., `mainClass = 'com.leetcode.category.sort.SortList'`. Then run:
+  ```bash
+  ./gradlew run
+  ```
 
 ---
 
@@ -272,3 +292,25 @@ public class Solution {
         // Implementation
     }
 }
+
+---
+
+## 10. Common Models & Utilities
+
+The `com.leetcode.common` package contains shared data structures and testing utilities.
+
+- **Models**: [ListNode](src/main/java/com/leetcode/common/ListNode.java), [TreeNode](src/main/java/com/leetcode/common/TreeNode.java)
+- **Test Utilities**: [TestUtils](src/main/java/com/leetcode/common/TestUtils.java)
+
+### Example usage in Tests:
+
+```java
+import com.leetcode.common.ListNode;
+import com.leetcode.common.TestUtils;
+
+// Convert array to list
+ListNode head = TestUtils.arrayToList(new int[]{1, 2, 3});
+
+// Compare results
+assertTrue(TestUtils.compareLists(expected, result));
+```
