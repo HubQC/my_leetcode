@@ -16,7 +16,8 @@
 7. [BFS (Breadth-First Search)](#7-bfs-breadth-first-search)
 8. [DFS (Depth-First Search)](#8-dfs-depth-first-search)
 9. [Prefix Sum](#9-prefix-sum)
-10. [Common Models & Utilities](#10-common-models--utilities)
+10. [Sweep Line](#10-sweep-line)
+11. [Common Models & Utilities](#11-common-models--utilities)
 
 ---
 
@@ -295,7 +296,15 @@ public class Solution {
 
 ---
 
-## 10. Common Models & Utilities
+## 10. Sweep Line
+*Core Skills: Intervals, Events Sorting, TreeMap*
+
+- [ ] [253. Meeting Rooms II](src/main/java/com/leetcode/category/sweepline/MeetingRoomsII.java) ([link](https://leetcode.com/problems/meeting-rooms-ii/)) (🟡 Medium)
+- [ ] [1094. Car Pooling](src/main/java/com/leetcode/category/sweepline/CarPooling.java) ([link](https://leetcode.com/problems/car-pooling/)) (🟡 Medium)
+- [ ] [218. The Skyline Problem](src/main/java/com/leetcode/category/sweepline/TheSkylineProblem.java) ([link](https://leetcode.com/problems/the-skyline-problem/)) (🔴 Hard)
+- [ ] [759. Employee Free Time](src/main/java/com/leetcode/category/sweepline/EmployeeFreeTime.java) ([link](https://leetcode.com/problems/employee-free-time/)) (🔴 Hard)
+
+## 11. Common Models & Utilities
 
 The `com.leetcode.common` package contains shared data structures and testing utilities.
 
